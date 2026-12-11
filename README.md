@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="mariana-at-austin-gp.jpg" alt="Mariana Antaya at the Austin Grand Prix, building an F1 prediction model" width="650">
+</div>
+
 # 2027 F1 Predictions
 
 An open starter project for building and comparing Formula 1 race predictions throughout the 2027 season.
